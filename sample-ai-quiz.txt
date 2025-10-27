@@ -1,0 +1,107 @@
+ARTIFICIAL INTELLIGENCE QUIZ
+============================
+
+1. What is Artificial Intelligence?
+A) A programming language used for web development
+B) The simulation of human intelligence by machines
+C) A type of computer hardware component
+D) An operating system for mobile devices
+Answer: B
+
+2. Which company developed ChatGPT?
+A) Google
+B) Microsoft
+C) OpenAI
+D) Meta (Facebook)
+Answer: C
+
+3. What does "ML" stand for in AI context?
+A) Multiple Languages
+B) Machine Learning
+C) Modern Logic
+D) Memory Loading
+Answer: B
+
+4. What is a Neural Network?
+A) A social media platform
+B) A type of computer network
+C) A machine learning model inspired by the human brain
+D) A programming language
+Answer: C
+
+5. What is Natural Language Processing (NLP)?
+A) A way to optimize computer processors
+B) AI's ability to understand and generate human language
+C) A programming paradigm
+D) A database query language
+Answer: B
+
+6. What is supervised learning?
+A) Learning with labeled training data
+B) Learning without any data
+C) Learning only from images
+D) Learning only from text
+Answer: A
+
+7. What is a "prompt" in the context of ChatGPT?
+A) A system error message
+B) The input or question you give to the AI
+C) The server response time
+D) A programming function
+Answer: B
+
+8. What does "AI hallucination" mean?
+A) When AI generates false or nonsensical information
+B) When AI runs too fast
+C) When AI uses too much memory
+D) When AI crashes
+Answer: A
+
+9. What is deep learning?
+A) A subset of machine learning using neural networks with multiple layers
+B) Learning about ocean depths
+C) A type of database
+D) A video game category
+Answer: A
+
+10. What is the Turing Test?
+A) A programming certification exam
+B) A test to determine if a machine can exhibit intelligent behavior indistinguishable from a human
+C) A speed test for computers
+D) A memory test for AI systems
+Answer: B
+
+11. What is computer vision in AI?
+A) AI's ability to understand and interpret visual information
+B) A tool for designing graphics
+C) A video editing software
+D) A display technology
+Answer: A
+
+12. What is reinforcement learning?
+A) Learning by trial and error with rewards and penalties
+B) Learning only from textbooks
+C) Learning without any feedback
+D) Learning only from videos
+Answer: A
+
+13. What does "GPT" stand for?
+A) General Purpose Technology
+B) Generative Pre-trained Transformer
+C) Global Processing Tool
+D) Graphical Programming Toolkit
+Answer: B
+
+14. What is transfer learning?
+A) Transferring files between computers
+B) Using knowledge from one task to improve performance on another
+C) Moving data to cloud storage
+D) Converting file formats
+Answer: B
+
+15. What is an AI model?
+A) A physical robot
+B) A mathematical representation trained on data to make predictions
+C) A 3D design software
+D) A database schema
+Answer: B

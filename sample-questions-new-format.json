@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is AI?",
+    "options": [
+      "Artificial Intelligence",
+      "Advanced Internet",
+      "Automated Input",
+      "Artificial Interaction"
+    ],
+    "answer": "Artificial Intelligence"
+  },
+  {
+    "question": "What is Machine Learning?",
+    "options": [
+      "A type of AI",
+      "A hardware component",
+      "A database system",
+      "A network protocol"
+    ],
+    "answer": "A type of AI"
+  },
+  {
+    "question": "Which language is commonly used for AI?",
+    "options": [
+      "HTML",
+      "Python",
+      "CSS",
+      "SQL"
+    ],
+    "answer": "Python"
+  },
+  {
+    "question": "What does NLP stand for?",
+    "options": [
+      "Network Layer Protocol",
+      "Natural Language Processing",
+      "New Learning Program",
+      "Neural Link Platform"
+    ],
+    "answer": "Natural Language Processing"
+  },
+  {
+    "question": "What is a neural network?",
+    "options": [
+      "A type of computer network",
+      "A brain scan technology",
+      "A machine learning model inspired by the brain",
+      "A social media platform"
+    ],
+    "answer": "A machine learning model inspired by the brain"
+  }
+]
